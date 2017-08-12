@@ -1,4 +1,4 @@
-An XProc 3.0 specification workshop will take place in Aachen (a.k.a. Aix-la-Chapelle or Aken) from Sept. 14 thru 15, 2017. 
+An XProc 3.0 specification workshop will take place in Aachen (a.k.a. Aix-la-Chapelle or Aken) on Sept. 14 and 15, 2017. 
 
 ## Venue 
 
