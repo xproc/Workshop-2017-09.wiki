@@ -35,6 +35,7 @@ Most of us stay in [Hotel am Marschiertor](http://www.hotel-marschiertor-aachen.
 Confirmed so far:
 
 * Gioele Barabucci
+* Achim Berndzen
 * Geert Bormans
 * Hans Hübner
 * Gerrit Imsieke
