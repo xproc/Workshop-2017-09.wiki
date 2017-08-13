@@ -40,5 +40,6 @@ Confirmed so far:
 * Hans Hübner
 * Gerrit Imsieke
 * Martin Kraetke
+* David Maus
 * Ari Nordström
 * Norman Walsh 
