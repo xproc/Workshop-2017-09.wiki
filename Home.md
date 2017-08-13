@@ -1,4 +1,4 @@
-An XProc 3.0 specification workshop will take place in Aachen (a.k.a. Aix-la-Chapelle or Aken) on Sept. 14 and 15, 2017. 
+An XProc 3.0 specification workshop will take place in Aachen (a.k.a. Aix-la-Chapelle or Aken, and [known by many other names](https://en.wikipedia.org/wiki/Aachen#Name)) on Sept. 14 and 15, 2017. 
 
 ## Venue 
 
@@ -12,7 +12,7 @@ Germany
 Begin: Thu Sept 14, 14:00  
 End: Fri Sept 15, 16:30
 
-The detailed agenda will be discussed on a separate page in this Wiki.
+The detailed agenda will be discussed [on a separate page in this Wiki](https://github.com/xproc/Workshop-2017-09/wiki/Agenda-and-Minutes).
 
 ## Getting there
 
