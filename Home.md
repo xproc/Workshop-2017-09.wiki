@@ -42,4 +42,5 @@ Confirmed so far:
 * Martin Kraetke
 * David Maus
 * Ari Nordström
+* Erik Siegel
 * Norman Walsh 
