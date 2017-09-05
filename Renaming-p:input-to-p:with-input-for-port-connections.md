@@ -49,5 +49,5 @@ We could do the same with &lt;p:pipe /> if someone comes up with a clever propos
 
 ***
 
-Please feel free to put your comments, critique or proposals below. Pleaseseparate it with a horizontal rule to improve readability. 
+Please feel free to put your comments, critique or proposals below. Please separate it with a horizontal rule to improve readability. 
 ***
