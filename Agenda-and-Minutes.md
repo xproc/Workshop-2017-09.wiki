@@ -11,6 +11,7 @@ Suggestions:
 * Semantics of text value templates: Should we adopt the XSLT-style of tvts, where everything is converted to a text node or should we follow the proposal in the current version of the specs to allow node (via variables) to be inserted in tvts?
 * Selected issues from other categories, in particular [core spec](https://github.com/xproc/3.0-specification/labels/core-spec) issues and [issues that apply to multiple steps](https://github.com/xproc/3.0-specification/labels/crosscutting-steps).  
 For example, we can ~~bikeshed about~~ discuss whether to [rename `p:input` `p:with-input`](https://github.com/xproc/3.0-specification/issues/106) when it’s used for a connection. [For an example please see this page](https://github.com/xproc/Workshop-2017-09/wiki/Renaming-p:input-to-p:with-input-for-port-connections).
+* Schedule for next XProc workshop before XML Prague? (Thanks to Jirka we will have a room for Feb. 6th and 7th 2018.)
 
 # Minutes
 
