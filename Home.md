@@ -9,7 +9,7 @@ Germany
 
 ## Schedule
 
-Begin: Thu Sept 14, 14:00  
+Begin: Thu Sept 14, 14:00 (Venue opens at 13:00 for early bird coffee)  
 End: Fri Sept 15, 16:30
 
 The detailed agenda will be discussed [on a separate page in this Wiki](https://github.com/xproc/Workshop-2017-09/wiki/Agenda-and-Minutes).
