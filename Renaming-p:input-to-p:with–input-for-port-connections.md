@@ -4,6 +4,7 @@ We do not have such an ambiguity with options: Options are declared with &lt;p:o
 
 Of course this change will make XProc even more verbose. To give you an idea of this might look like, I took one of the example pipelines from the specs (where all connections are explicit) and changed it to the proposed new style:
 
+```xml
     <p:declare-step xmlns:p="http://www.w3.org/ns/xproc"
 		name="xinclude-and-validate"
 		version="3.0">
@@ -28,6 +29,7 @@ Of course this change will make XProc even more verbose. To give you an idea of 
         </p:with-input>
       </p:validate-with-xml-schema>
     </p:declare-step>
+```
 
 >I will add one or more examples in the coming days
 
@@ -35,19 +37,26 @@ The basic question from my point of view is, whether this change will result in 
 
 If you take this change together with proposed syntactic sugar, the effort to write a pipeline might be comparable to XProc 1.0 (hopefully even less). For example if we have
 
+```xml
     <p:with-input port="source" href="uri" />
-
+```
 as a shortcut for
-
+```xml
     <p:with-input port="source">
       <p:document href="uri" />
     </p:with-input>
-
+```
 We could do the same with &lt;p:pipe /> if someone comes up with a clever proposal to distinguish between the bound port and the pipe port:
-
+```xml
     <p:with-input port="source" step="step" ??="port" />
-
+```
 ***
 
 Please feel free to put your comments, critique or proposals below. Please separate it with a horizontal rule to improve readability. 
+***
+GI: Maybe `step-port="…"`?
+
+I wonder, though, whether learning this syntactic alternative for simple plumbing tasks will make it even harder for beginners to grasp the language.
+
+Generally, although it looks verbose and unfamiliar in the beginning, I’m in favor of `p:with-input` for connections. People who argue for conciseness should consider renaming `p:with-option` to `p:option` (or they should consider not using an XML syntax at all…)
 ***
