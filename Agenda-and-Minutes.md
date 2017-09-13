@@ -8,6 +8,7 @@ Suggestions:
 * [Diagnostics](https://github.com/xproc/3.0-specification/labels/diagnostics)
 * Representation of non-XML documents (please read the section about [proxy documents](http://spec.xproc.org/master/head/xproc30/#proxy-documents) as it is an attempt to specify what we discussed at the [2017-06 FTF meeting](https://github.com/xproc/Workshop-2017-06/wiki/Minutes))
 * Step library (see the [`atomic-step` category](https://github.com/xproc/3.0-specification/labels/atomic-step) and the 2017-06 minutes mentioned above)
+* [User-defined functions](https://github.com/xproc/3.0-specification/labels/user-defined-functions)
 * Dynamic evaluation (the proposed [`p:run`](https://github.com/xproc/3.0-specification/issues/97) step)
 * Semantics of text value templates: Should we adopt the XSLT-style of tvts, where everything is converted to a text node or should we follow the proposal in the current version of the specs to allow node (via variables) to be inserted in tvts?
 * Selected issues from other categories, in particular [core spec](https://github.com/xproc/3.0-specification/labels/core-spec) issues and [issues that apply to multiple steps](https://github.com/xproc/3.0-specification/labels/crosscutting-steps).  
