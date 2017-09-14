@@ -68,3 +68,20 @@ Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0
 
 
 * Change be filter to an AVT interpreted as an XPath expression
+
+## User-defined functions
+
+There should be instructions to import at least XQuery and XSLT functions. 
+
+Maybe a commercial Saxon is necessary for implementations that use Saxon. 
+
+Question: Make support implementation-defined (“I support only import of XSLT”, for example)?
+
+ES: What happens with global variables when the library is loaded?
+
+NDW: Whatever is supplied as value when it is loaded (during static analysis phase).
+
+
+## `p:run`
+
+HH: Rename it `p:eval`, in line with everyone else’s naming conventions for these things
