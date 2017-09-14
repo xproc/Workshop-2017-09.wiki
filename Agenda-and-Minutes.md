@@ -32,3 +32,22 @@ For example, we can ~~bikeshed about~~ discuss whether to [rename `p:input` `p:w
 
 * Filed [#136](https://github.com/xproc/3.0-specification/issues/136) as requested by GBa
 
+## Diagnostics
+
+* Briefly discussed diagnostics. Some new points re debugging:
+  * GBa, HH: Maybe have a pipeline-independent option that will specify which ports’ input and output will be written to disk
+  * GI: If the storage path depends on the name/type/base URI/…, you also have to include iteration position in the path when looping
+  * AB: Jostein made a similar proposal some time
+  * GI: Maybe each pipeline should have a special port for debugging configuration?
+  * DM: Probably doesn’t belong into the core sped
+  * HH: Error (executed step) locator is crucial
+  * GBa: 3 different things: 1. Where did an error happen (line?). 2. How did I get there (stack trace). 3. ?
+  * AB, ES: XPath location in the pipeline minimum location information
+  * Maybe add `xml:id`s to steps in order to have locators (as tuples of pipeline types and IDs/XPaths, or multiple of these tuples for an execution path on the stack trace) also for dynamic evaluation
+  * AB: Do we have to specify error attributes and stack trace language?
+  * GBo: Use injection (and then dynamic execution) for additional validation and logging
+  * Maybe exclude it from the core spec and have a distinct specification for injection (AB: If the processor is message based, intercepting messages is easy)
+
+Agreement to put injection and execution path location into a different spec.
+
+GBa: In the meantime, I’d ask implementers to add an implementation-specific option so that I can just dump everything that appears on every port into files (maybe as a stack trace / “execution plan” whose items link to the files that the processor stores in the file system)
