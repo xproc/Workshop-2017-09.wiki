@@ -62,3 +62,9 @@ Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0
 * GI argues that this is partly due to circumstances (XML vs. non-XML docs, XPath as expression language, `p:…()` functions may not be evaluated by steps – the `p:split-sequence` problem).
 * Proposal (NDW): Instead of letting magic (primary input/output of the processing step is specified to be XML) decide when to process a proxy document as XML or not, have an explicit compound step that accepts any XML or non-XML document, provides a basic XML representation of the document properties and that emits whatever author produces when manipulating this XML, re-attaching any identifiable change to metadata from this XML representation back to the original document.
 
+* Change document properties to map QName → XDM item
+
+* The split-sequence issue can be solved with for-each with different output baskets (no requirement any more to have the same output ports in each branch of a p:choose within the p:for-each)
+
+
+* Change be filter to an AVT interpreted as an XPath expression
