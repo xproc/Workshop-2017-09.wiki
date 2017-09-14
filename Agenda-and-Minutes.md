@@ -15,6 +15,20 @@ Suggestions:
 For example, we can ~~bikeshed about~~ discuss whether to [rename `p:input` `p:with-input`](https://github.com/xproc/3.0-specification/issues/106) when it’s used for a connection. [For an example please see this page](https://github.com/xproc/Workshop-2017-09/wiki/Renaming-p:input-to-p:with-input-for-port-connections).
 * Schedule for next XProc workshop before XML Prague? (Thanks to Jirka we will have a room for Feb. 6th and 7th 2018.)
 
+## Participants
+
+* Achim Berndzen (AB)
+* Gioele Barabucci (GBa)
+* Erik Siegel (ES)
+* Ari Nordström (AN), Chair of the W3C [XProc Next Community Group](https://www.w3.org/community/xproc-next/)
+* Geert Bormans (GBo)
+* Martin Kraetke (MK)
+* Hans Hübner (HH)
+* Gerrit Imsieke (GI)
+* David Maus (DM)
+* Norman Walsh (NW)
+
 # Minutes
 
-tbd
+* Filed #136 as requested by GBa
+
