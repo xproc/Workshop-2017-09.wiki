@@ -51,3 +51,8 @@ Suggestions:
 Agreement to put injection and execution path location into a different spec.
 
 GBa: In the meantime, I’d ask implementers to add an implementation-specific option so that I can just dump everything that appears on every port into files (maybe as a stack trace / “execution plan” whose items link to the files that the processor stores in the file system)
+
+## `p:with-input`
+
+Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0-specification/issues/106) when used for connections.
+
