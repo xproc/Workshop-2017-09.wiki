@@ -30,5 +30,5 @@ For example, we can ~~bikeshed about~~ discuss whether to [rename `p:input` `p:w
 
 # Minutes
 
-* Filed #136 as requested by GBa
+* Filed [#136](https://github.com/xproc/3.0-specification/issues/136) as requested by GBa
 
