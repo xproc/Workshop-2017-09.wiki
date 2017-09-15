@@ -118,5 +118,11 @@ Align with XSLT (underscore?)
 
 * [#136 Change implicit primary port behavior for p:pipeline](https://github.com/xproc/3.0-specification/issues/136): Almost consensus, need to agree on a name for `p:declare-step`
 * [#135 User-defined functions per p:variable?](https://github.com/xproc/3.0-specification/issues/135): More analysis necessary. Maybe make support of function items optional.
-* [#132 Do we want to bring p:data back?](https://github.com/xproc/3.0-specification/issues/132): 
+* [#132 Do we want to bring p:data back?](https://github.com/xproc/3.0-specification/issues/132): Consensus to use `<p:document override-content-type"…"/>` and see how it works in practice
+* [#112 What is an XSLTMatchPattern in 3.0?](https://github.com/xproc/3.0-specification/issues/112) see last comments
+* [#128 try-catch-finally](https://github.com/xproc/3.0-specification/issues/128) accepted without discussion
+* [#111 Document the difference between step-evaluated and pipeline-evaluated expressions](https://github.com/xproc/3.0-specification/issues/111): add note
+* [#104 Think about more implicit connections](https://github.com/xproc/3.0-specification/issues/104) declined (too complicated, limited use)
+* [#100 Specify function names/signatures and default result representations for invocations from XDM-compliant environments](https://github.com/xproc/3.0-specification/issues/100): postpone, and exclude it from the core spec
+* [#93 content-type attribute on p:output](https://github.com/xproc/3.0-specification/issues/93) see comments
 
