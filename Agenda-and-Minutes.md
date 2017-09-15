@@ -110,5 +110,8 @@ Otherwise, see the discussion at https://github.com/xproc/3.0-specification/issu
 
 Align with XSLT (underscore?)
 
+## Semantics of text value templates
+
+* Consensus to not restrict to creating strings/text, but also to enable creating structures (and see whether it creates problems or is too confusing)
 
 
