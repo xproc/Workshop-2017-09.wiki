@@ -114,4 +114,9 @@ Align with XSLT (underscore?)
 
 * Consensus to not restrict to creating strings/text, but also to enable creating structures (and see whether it creates problems or is too confusing)
 
+## `core-spec` issues
+
+* [#136 Change implicit primary port behavior for p:pipeline](https://github.com/xproc/3.0-specification/issues/136): Almost consensus, need to agree on a name for `p:declare-step`
+* [#135 User-defined functions per p:variable?](https://github.com/xproc/3.0-specification/issues/135): More analysis necessary. Maybe make support of function items optional.
+* [#132 Do we want to bring p:data back?](https://github.com/xproc/3.0-specification/issues/132): 
 
