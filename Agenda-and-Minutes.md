@@ -147,6 +147,7 @@ Align with XSLT (underscore?)
 
 ## Issues that are related to multiple steps (label `crosscutting-steps`)
 
-[#78 Legacy from 1.0: Consider adding @timeout to control potentially long-running steps](https://github.com/xproc/3.0-specification/issues/78) yes, see most recent comment
-[#64 Legacy from 1.0: default error port](https://github.com/xproc/3.0-specification/issues/64) see most recent comments
+* [#78 Legacy from 1.0: Consider adding @timeout to control potentially long-running steps](https://github.com/xproc/3.0-specification/issues/78) yes, see most recent comment
+* [#64 Legacy from 1.0: default error port](https://github.com/xproc/3.0-specification/issues/64) see most recent comments
+
 
