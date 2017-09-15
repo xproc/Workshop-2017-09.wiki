@@ -1,9 +1,5 @@
 # Agenda
 
-Will be agreed upon on the 14th.
-
-Suggestions:
-
 * Status update
 * [Diagnostics](https://github.com/xproc/3.0-specification/labels/diagnostics)
 * [Rename `p:input` `p:with-input`](https://github.com/xproc/3.0-specification/issues/106) when it’s used for a connection. [For an example please see this page](https://github.com/xproc/Workshop-2017-09/wiki/Renaming-p:input-to-p:with-input-for-port-connections).
@@ -60,9 +56,11 @@ Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0
 
 * Proposal perceived as inelegant or arbitrary by some
 * GI argues that this is partly due to circumstances (XML vs. non-XML docs, XPath as expression language, `p:…()` functions may not be evaluated by steps – the `p:split-sequence` problem).
-* Proposal (NDW): Instead of letting magic (primary input/output of the processing step is specified to be XML) decide when to process a proxy document as XML or not, have an explicit compound step that accepts any XML or non-XML document, provides a basic XML representation of the document properties and that emits whatever author produces when manipulating this XML, re-attaching any identifiable change to metadata from this XML representation back to the original document.
+* Proposal (NDW): Instead of letting magic (primary input/output of the processing step is specified to be XML) decide when to process a proxy document as XML or not, have an explicit compound step that accepts any XML or non-XML document, provides a basic XML representation of the document properties and that emits whatever author produces when manipulating this XML, re-attaching any identifiable change to metadata from this XML representation back to the original document. Document properties will be updated from `/c:document-properties/my:prop`, where the property `my:prop` will be an atomic value (maybe as per an `xsi:type` annotation) or an XML structure, depending on whether its content is flat or not. As a prerequisite:
 
 * Change document properties to map QName → XDM item
+
+* Updating then `content-type` property might be flagged as an error. Use `p:cast-content-type` for it.
 
 * The split-sequence issue can be solved with for-each with different output baskets (no requirement any more to have the same output ports in each branch of a p:choose within the p:for-each)
 
