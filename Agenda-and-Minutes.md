@@ -70,7 +70,7 @@ Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0
 * maybe the catch error port as error input port?
 
 
-## p:filter 
+## `p:filter` / AVTs for XPath-constructing attributes
 
 * Permit AVTs for `@select` for building XPath expressions?
 * Same for `p:string-replace/@replace`?
@@ -93,3 +93,5 @@ NDW: Whatever is supplied as value when it is loaded (during static analysis pha
 ## `p:run`
 
 HH: Rename it `p:eval`, in line with everyone else’s naming conventions for these things
+
+Otherwise, see the discussion at https://github.com/xproc/3.0-specification/issues/97
