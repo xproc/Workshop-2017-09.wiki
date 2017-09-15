@@ -150,4 +150,12 @@ Align with XSLT (underscore?)
 * [#78 Legacy from 1.0: Consider adding @timeout to control potentially long-running steps](https://github.com/xproc/3.0-specification/issues/78) yes, see most recent comment
 * [#64 Legacy from 1.0: default error port](https://github.com/xproc/3.0-specification/issues/64) see most recent comments
 
+## Issues `compound-step` 
+
+* [#80 Legacy from 1.0: Consider removing p:group from p:try](https://github.com/xproc/3.0-specification/issues/80) probably keep it
+* [#27 p:wait-for-change](https://github.com/xproc/3.0-specification/issues/27) deferred
+* [#26 p:until](https://github.com/xproc/3.0-specification/issues/26) deferred
+* Consider adding `p:if`, now that we dropped the requirement that each step needs to provide a fixed set of output ports for each execution path.
+
+The meeting ended with mutual backslapping because we thought that we solved a lot of issues, some of them fundamental.
 
