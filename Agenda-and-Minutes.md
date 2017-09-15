@@ -125,4 +125,28 @@ Align with XSLT (underscore?)
 * [#104 Think about more implicit connections](https://github.com/xproc/3.0-specification/issues/104) declined (too complicated, limited use)
 * [#100 Specify function names/signatures and default result representations for invocations from XDM-compliant environments](https://github.com/xproc/3.0-specification/issues/100): postpone, and exclude it from the core spec
 * [#93 content-type attribute on p:output](https://github.com/xproc/3.0-specification/issues/93) see comments
+* [#92 Compare XProc def of text-value templates with current XSLT draft](https://github.com/xproc/3.0-specification/issues/92) nodes (see above)
+* [#87 Legacy from 1.0: Sibling shadowing for variables should be allowed](https://github.com/xproc/3.0-specification/issues/87) allow shadowing and variables everywhere
+* [#85 Legacy from 1.0: What document properties are preserved/removed by steps in the pipeline](https://github.com/xproc/3.0-specification/issues/85) see most recent comments
+* [#84 Legacy from 1.0: Legacy from 1.0: Where do we say that it's an error to attempt to make a connection to a port that doesn't exist?](https://github.com/xproc/3.0-specification/issues/84) postpone, look at the purported gap in due time
+* [#77 Legacy from 1.0: clarify how syntactic shortcut for options are used with non-string option values](https://github.com/xproc/3.0-specification/issues/77) AVTs
+* [#71 Legacy from 1.0: Clarify the distinction between p:input declarations and connections even better](https://github.com/xproc/3.0-specification/issues/71) `p:with-input`
+* [#69 Legacy from 1.0: Clarify the concept of "URI appearing in an option value"](https://github.com/xproc/3.0-specification/issues/69) →NDW
+* [#68 Legacy from 1.0: Clarify variable and option shadowing rules](https://github.com/xproc/3.0-specification/issues/68) duplicate
+* [#66 Legacy from 1.0: Reading document properties in a step-evaluated XPath](https://github.com/xproc/3.0-specification/issues/66) workaround for split-sequence for non-XML documents available, see last comment
+* [#65 Legacy from 1.0: Allow access to a sequence output via the default collection of the XPath context](https://github.com/xproc/3.0-specification/issues/65) go with NDW’s proposed resolution
+* [#61 Legacy from 1.0: Syntax: add @pipe to make defining connections easier](https://github.com/xproc/3.0-specification/issues/61) as per most recent comment
+* [#55 Legacy from 1.0: Can maps nest? What's the serialization story?](https://github.com/xproc/3.0-specification/issues/55) as per most recent comment
+* [#54 Legacy from 1.0: c:param can have content](https://github.com/xproc/3.0-specification/issues/54) no `c:param` any more
+* [#52 Legacy from 1.0: Describe context for understanding variables and options](https://github.com/xproc/3.0-specification/issues/52) duplicate
+* [#51 Legacy from 1.0: Should XProc adopt shadow attributes?](https://github.com/xproc/3.0-specification/issues/51) deferred
+* [#44 Legacy from 1.0: 3.8 Consider using XDM everywhere](https://github.com/xproc/3.0-specification/issues/44) yes, closed (superseded by something else)
+* [#42 Legacy from 1.0: 3.5 Provide a mechanism for importing user-defined functions](https://github.com/xproc/3.0-specification/issues/42) superseded by something else
+* [#37 Legacy from 1.0: # 2.7.2 Syntax: allow <p:pipe port="secondary"/>](https://github.com/xproc/3.0-specification/issues/37) accepted
+* [#10 Support importing function libraries](https://github.com/xproc/3.0-specification/issues/37) yes, superseded by something else
+
+## Issues that are related to multiple steps (label `crosscutting-steps`)
+
+[#78 Legacy from 1.0: Consider adding @timeout to control potentially long-running steps](https://github.com/xproc/3.0-specification/issues/78) yes, see most recent comment
+[#64 Legacy from 1.0: default error port](https://github.com/xproc/3.0-specification/issues/64) see most recent comments
 
