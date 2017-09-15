@@ -92,6 +92,16 @@ NDW: Whatever is supplied as value when it is loaded (during static analysis pha
 
 ## `p:run`
 
-HH: Rename it `p:eval`, in line with everyone else’s naming conventions for these things
+HH: Rename it `p:eval`, in line with everyone else’s naming conventions for these things. Agreement.
+
+Runs in its own context; does not inherit any environment except for the documents and options passed to it.
+
+Agreement that the interface (port / option signature) needs to be specified in advance. This prevents us from inventing output ports as we go within the dynamically created. 
+
+NDW: Maybe introduce an option `all-ports-declared="input|output|both true|false"`.
+
+Dynamic error if it reads an input that wasn’t specified. Dynamic error if it doesn’t provide an output port that was specified...
 
 Otherwise, see the discussion at https://github.com/xproc/3.0-specification/issues/97
+
+
