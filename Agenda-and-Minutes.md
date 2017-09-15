@@ -8,7 +8,7 @@
 * [User-defined functions](https://github.com/xproc/3.0-specification/labels/user-defined-functions)
 * Semantics of text value templates: Should we adopt the XSLT-style of tvts, where everything is converted to a text node or should we follow the proposal in the current version of the specs to allow node (via variables) to be inserted in tvts?
 * Selected issues from other categories, in particular [core spec](https://github.com/xproc/3.0-specification/labels/core-spec) issues and [issues that apply to multiple steps](https://github.com/xproc/3.0-specification/labels/crosscutting-steps).  
-* Step library (see the [`atomic-step` category](https://github.com/xproc/3.0-specification/labels/atomic-step) and the 2017-06 minutes mentioned above)
+* Step library (see the [`atomic-step` category](https://github.com/xproc/3.0-specification/labels/atomic-step) and the 2017-06 minutes mentioned above). Note: We did not have time to look into the step library this time. [This](https://github.com/xproc/Workshop-2017-06/wiki/Minutes#step-library) is where we left off in London in June.
 * Schedule for next XProc workshop before XML Prague? (Thanks to Jirka we will have a room for Feb. 6th and 7th 2018.)
 
 ## Participants
