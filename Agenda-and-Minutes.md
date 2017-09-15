@@ -104,4 +104,11 @@ Dynamic error if it reads an input that wasn’t specified. Dynamic error if it 
 
 Otherwise, see the discussion at https://github.com/xproc/3.0-specification/issues/97
 
+## `@use-when` evaluated statically?
+
+[Add static to variable declarations](https://github.com/xproc/3.0-specification/issues/138)
+
+Align with XSLT (underscore?)
+
+
 
