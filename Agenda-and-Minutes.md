@@ -64,8 +64,17 @@ Consensus to [change `p:input` into `p:with-input`](https://github.com/xproc/3.0
 
 * The split-sequence issue can be solved with for-each with different output baskets (no requirement any more to have the same output ports in each branch of a p:choose within the p:for-each)
 
+## `p:finally`
 
-* Change be filter to an AVT interpreted as an XPath expression
+* allow arbitrary outputs (will be added to the outputs of the containing `p:try`)
+* maybe the catch error port as error input port?
+
+
+## p:filter 
+
+* Permit AVTs for `@select` for building XPath expressions?
+* Same for `p:string-replace/@replace`?
+* Someone needs to identify all candidates for attributes that are AVTs
 
 ## User-defined functions
 
@@ -78,6 +87,7 @@ Question: Make support implementation-defined (“I support only import of XSLT
 ES: What happens with global variables when the library is loaded?
 
 NDW: Whatever is supplied as value when it is loaded (during static analysis phase).
+
 
 
 ## `p:run`
