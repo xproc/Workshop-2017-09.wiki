@@ -37,7 +37,7 @@
   * GI: Maybe each pipeline should have a special port for debugging configuration?
   * DM: Probably doesn’t belong into the core sped
   * HH: Error (executed step) locator is crucial
-  * GBa: 3 different things: 1. Where did an error happen (line?). 2. How did I get there (stack trace). 3. ?
+  * GBa: 3 different things: 1. Data and context in which the error, or the forced "core dump", occurred (the document at this point); 2. Where did an error happen (source file/line); 3. How did I get there (stack trace).
   * AB, ES: XPath location in the pipeline minimum location information
   * Maybe add `xml:id`s to steps in order to have locators (as tuples of pipeline types and IDs/XPaths, or multiple of these tuples for an execution path on the stack trace) also for dynamic evaluation
   * AB: Do we have to specify error attributes and stack trace language?
